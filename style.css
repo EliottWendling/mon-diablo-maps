@@ -1,0 +1,209 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #0a0a0a;
+  color: #c8a96e;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+  background: linear-gradient(180deg, #1a0000 0%, #0a0a0a 100%);
+  border-bottom: 2px solid #8b0000;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #e8c56e;
+  text-shadow: 0 0 20px #8b0000, 0 0 40px #8b000055;
+  letter-spacing: 0.1em;
+}
+
+.subtitle {
+  color: #888;
+  font-style: italic;
+  margin-top: 0.4rem;
+}
+
+/* Version navigation tabs */
+#version-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 1rem;
+  background-color: #111;
+  border-bottom: 1px solid #2a0000;
+}
+
+.version-btn {
+  background: #1a0000;
+  color: #c8a96e;
+  border: 1px solid #8b0000;
+  padding: 0.4rem 1.2rem;
+  cursor: pointer;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.version-btn:hover,
+.version-btn.active {
+  background: #8b0000;
+  color: #e8c56e;
+}
+
+/* Main content */
+main {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+main h2 {
+  font-size: 1.5rem;
+  color: #e8c56e;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid #8b0000;
+  padding-left: 0.75rem;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+/* Version card */
+.version-card {
+  background: #111;
+  border: 1px solid #2a0000;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+.version-card:hover {
+  transform: translateY(-4px);
+  border-color: #8b0000;
+  box-shadow: 0 8px 24px #8b000044;
+}
+
+.version-card .card-header {
+  background: linear-gradient(135deg, #1a0000 0%, #2a0808 100%);
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.version-card .card-icon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.version-card .card-title {
+  font-size: 1.15rem;
+  color: #e8c56e;
+  font-weight: bold;
+}
+
+.version-card .card-year {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.version-card .card-body {
+  padding: 1rem 1.25rem;
+}
+
+.version-card .card-desc {
+  font-size: 0.88rem;
+  color: #aaa;
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+}
+
+.version-card .card-meta {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  background: #1a0000;
+  border: 1px solid #5a0000;
+  color: #c8a96e;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 12px;
+}
+
+.badge.platform {
+  border-color: #003366;
+  background: #001a33;
+  color: #6ab0e8;
+}
+
+/* Map card */
+.map-card {
+  background: #111;
+  border: 1px solid #2a0000;
+  border-radius: 8px;
+  padding: 1.25rem;
+  transition: border-color 0.2s;
+}
+
+.map-card:hover {
+  border-color: #8b0000;
+}
+
+.map-card h3 {
+  color: #e8c56e;
+  margin-bottom: 0.5rem;
+}
+
+.map-card .map-type {
+  font-size: 0.78rem;
+  color: #888;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.map-card p {
+  font-size: 0.87rem;
+  color: #aaa;
+  line-height: 1.5;
+}
+
+/* Back button */
+#back-btn {
+  background: none;
+  border: 1px solid #5a0000;
+  color: #c8a96e;
+  cursor: pointer;
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  font-family: inherit;
+  margin-bottom: 1.5rem;
+  transition: background 0.2s;
+}
+
+#back-btn:hover {
+  background: #1a0000;
+}
+
+/* Utility */
+.hidden {
+  display: none !important;
+}
